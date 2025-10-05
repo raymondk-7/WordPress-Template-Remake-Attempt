@@ -1,0 +1,94 @@
+.menu {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(100%);
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+#menu-toggle:checked ~ .menu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+*{
+  text-decoration: none;
+}
+
+.navbar {
+  background-color: red;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  font-family: "Source Serif 4", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  padding-right: 15px;
+  padding-left: 15px;
+  min-width: 100%;
+}
+
+.navdiv {
+  align-items: center;
+  display: flex;
+} 
+
+a:visited {
+  color: black; /*Original link colour*/
+  text-decoration: none; /*Prevents colour change*/
+}
+
+/* Ensures padding/borders don’t break layout */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Makes the page take full width of the viewport */
+body {
+  width: 100%;
+  max-width: 100vw;
+  overflow-x: hidden;
+  font-family: sans-serif; /* Optional: set your default font */
+}
+
+/* Responsive container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Images and videos scale properly */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.logo {
+  font-size: 24px;
+}
+
+li {
+  display: inline-block;
+}
+
+nav ul li {
+  /* Somehow this is what gets the ul elements to show on one line. Nothing else*/
+  font-size: 16px;
+  list-style: none;
+  display: inline-block;
+}
+
+.navdiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 40px;
+  padding-left: 10%;
+  padding-right: 10%;
+}
